@@ -7,7 +7,7 @@ LABEL description="Comic-style DevOps landing page"
 COPY nginx.conf /etc/nginx/nginx.conf
 
 # Copy landing page
-COPY devops-comic-landing.html /usr/share/nginx/html/index.html
+COPY index.html /usr/share/nginx/html/index.html
 
 # Expose port
 EXPOSE 80
